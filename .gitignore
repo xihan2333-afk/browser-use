@@ -1,0 +1,24 @@
+# Go 编译产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+
+# 实验运行产物（保留目录结构）
+runs/*
+!runs/.gitkeep
+
+# 环境变量与本地密钥
+.env
+.env.local
+
+# IDE / 编辑器配置
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
